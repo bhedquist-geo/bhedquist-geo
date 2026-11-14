@@ -85,7 +85,7 @@ I keep curated GitHub star lists for learning the modern geospatial data science
 
 **Applications and tools:**
 
-- [climate-weather-data](https://github.com/stars/bhedquist-geo/lists/climate-weather-data): Climate and weather data science: MetPy, xclim, climpred, ERA5 and CMIP tools, and tutorials.
+- [climate-hydrology-hazards](https://github.com/stars/bhedquist-geo/lists/climate-hydrology-hazards): Climate, hydrology, and hazards: MetPy, xclim, climpred, ERA5, CMIP, drought indices, flood and hydrologic modeling, groundwater.
 - [open-source-gis](https://github.com/stars/bhedquist-geo/lists/open-source-gis): Open-source desktop and server GIS: QGIS, GRASS, GeoNode, pygeoapi, and curated awesome lists.
 - [ai-assisted-coding-tools](https://github.com/stars/bhedquist-geo/lists/ai-assisted-coding-tools): AI-assisted coding tools for research and teaching workflows.
 
