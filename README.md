@@ -6,6 +6,14 @@
 
 I'm a geography professor at Texas A&M University-Kingsville with 20+ years of experience in GIS, remote sensing, and climate science. I teach in our GIS certificate program and in geography and geoscience courses. Alongside that work, I'm building GeoAI skills (Python, machine learning, Google Earth Engine) to bring remote sensing foundation models and applied ML into my research and teaching.
 
+## Current Focus
+
+- 🔭 **Building:** a cloud-native climate data pipeline for El Niño risk analysis with Google Earth Engine, xee, Xarray, Zarr, and Cloud Storage. The Earth Engine to Zarr stage is tested, and next I am preparing model-ready data.
+- 📂 **Public work:** [geoai-data-pipelines](https://github.com/bhedquist-geo/geoai-data-pipelines), a teaching notebook on Earth Engine, BigQuery, DuckDB, and MotherDuck using synthetic data.
+- 💧 **Applied research:** South Texas Sand Sheet change and Ogallala Aquifer depletion and drought, using remote sensing and GeoAI.
+- 🌱 **Learning:** Python and SQL for spatial data, applied statistics, machine learning, and modular, tested code.
+- 🧭 **Next:** satellite embeddings, geospatial foundation models (Prithvi, Clay), and SAM/SamGeo.
+
 ## Resources for Modernizing Your Geospatial Stack (Python & SQL)
 
 Free introductory resources for geospatial students and professionals moving from desktop GIS toward the modern Python and SQL stack.
@@ -19,13 +27,6 @@ Free introductory resources for geospatial students and professionals moving fro
 - **Cloud-native formats:** the [Cloud-Optimized Geospatial Formats Guide](https://guide.cloudnativegeo.org/) explains COG, GeoParquet, and Zarr, which let software read just the part of a file it needs over the web instead of downloading the whole thing.
 - **Data too big for memory:** [Xarray Tutorial](https://tutorial.xarray.dev) for rasters and climate data, then the Dask tutorials in [Geospatial Python Tutorials](https://www.geopythontutorials.com/) for parallel processing.
 - **Spatial SQL at cluster scale (awareness only):** [Apache Sedona](https://sedona.apache.org/) runs spatial SQL across clusters; see its [Spatial SQL tutorial](https://sedona.apache.org/latest/tutorial/sql/).
-
-## Current Focus
-
-- 🔭 **Building:** a multi-temporal El Niño climate risk pipeline. Google Earth Engine (MODIS LST, ERA5-Land soil moisture, NOAA ONI) → Cloud Storage → partitioned, clustered BigQuery tables with spatial joins. Next: matrix construction and ConvLSTM prototyping.
-- 💧 **Applied focus:** ongoing research on the South Texas Sand Sheets (geomorphology and spatio-temporal change, using remote sensing and GeoAI), and Southern High Plains / Ogallala Aquifer depletion and long-term drought, using GRACE/GRACE-FO gravimetry and USGS groundwater data.
-- 🌱 **Learning:** intermediate Python and SQL, BigQuery GIS, ML fundamentals, and turning Colab notebooks into modular, tested Python.
-- 🧭 **Exploring:** geospatial foundation models (Prithvi, Clay), SAM/SamGeo, and Hugging Face for use in my courses and research.
 
 ## Tech Stack
 
@@ -47,7 +48,9 @@ Free introductory resources for geospatial students and professionals moving fro
 
 **Cloud & data engineering:**
 ![BigQuery GIS](https://img.shields.io/badge/-BigQuery%20GIS-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![Cloud Storage](https://img.shields.io/badge/-Google%20Cloud%20Storage-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Zarr](https://img.shields.io/badge/-Zarr-E4416B?style=flat)
 ![Colab](https://img.shields.io/badge/-Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 ![JupyterLab](https://img.shields.io/badge/-JupyterLab-F37626?style=flat&logo=jupyter&logoColor=white)
 
@@ -61,6 +64,7 @@ Free introductory resources for geospatial students and professionals moving fro
 **Building toward:**
 ![Vertex AI](https://img.shields.io/badge/-Vertex%20AI-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![PyTorch / TorchGeo](https://img.shields.io/badge/-PyTorch%20%2F%20TorchGeo-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TerraTorch](https://img.shields.io/badge/-TerraTorch-5C3EE8?style=flat)
 ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 
 ## GeoAI Resource Lists
