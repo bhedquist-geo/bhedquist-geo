@@ -9,7 +9,7 @@ I'm a geography professor at Texas A&M University-Kingsville with 20+ years of e
 ## Current Focus
 
 - 🔭 **Building:** a cloud-native climate data pipeline for El Niño risk analysis with Google Earth Engine, xee, Xarray, Zarr, and Cloud Storage. The Earth Engine to Zarr stage is tested, and next I am preparing model-ready data.
-- 📂 **Public work:** [geoai-data-pipelines](https://github.com/bhedquist-geo/geoai-data-pipelines), a teaching notebook on Earth Engine, BigQuery, DuckDB, and MotherDuck using synthetic data.
+- 📂 **Public work:** [geoai-data-pipelines](https://github.com/bhedquist-geo/geoai-data-pipelines), three teaching notebooks on spatial data pipelines with DuckDB. Two run with no accounts or tokens (one uses real Overture building data), and one adds Earth Engine, BigQuery, and MotherDuck.
 - 💧 **Applied research:** South Texas Sand Sheet change and Ogallala Aquifer depletion and drought, using remote sensing and GeoAI.
 - 🌱 **Learning:** Python and SQL for spatial data, applied statistics, machine learning, and modular, tested code.
 - 🧭 **Next:** satellite embeddings, geospatial foundation models (Prithvi, Clay), and SAM/SamGeo.
