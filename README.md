@@ -35,6 +35,7 @@ I'm a geography professor at Texas A&M University-Kingsville with 20+ years of e
 **Cloud & data engineering:**
 ![BigQuery GIS](https://img.shields.io/badge/-BigQuery%20GIS-669DF6?style=flat&logo=googlebigquery&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
+![MotherDuck](https://img.shields.io/badge/-MotherDuck-FF9538?style=flat)
 ![Cloud Storage](https://img.shields.io/badge/-Google%20Cloud%20Storage-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Zarr](https://img.shields.io/badge/-Zarr-E4416B?style=flat)
 ![Colab](https://img.shields.io/badge/-Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
