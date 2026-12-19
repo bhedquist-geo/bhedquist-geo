@@ -8,11 +8,11 @@ I'm a geography professor at Texas A&M University-Kingsville with 20+ years of e
 
 ## Current Focus
 
-- 🔭 **Building:** a cloud-native climate data pipeline for El Niño risk analysis with Google Earth Engine, xee, Xarray, Zarr, and Cloud Storage. The Earth Engine to Zarr stage is tested, and next I am preparing model-ready data.
-- 📂 **Public work:** [geoai-data-pipelines](https://github.com/bhedquist-geo/geoai-data-pipelines), three teaching notebooks on spatial data pipelines with DuckDB, each of which opens in Google Colab. Two run with no accounts or tokens: one uses synthetic demo data, and one uses real Overture Maps building footprints with data quality checks. The third is a MotherDuck cloud version.
+- 🔭 **Building:** a cloud-native climate data pipeline for El Niño risk analysis with Google Earth Engine, xee, Xarray, Zarr, and Cloud Storage. The Earth Engine to Zarr stage and the model-ready data matrix are tested. Next are drought-index (SPI) notebooks and satellite embeddings.
+- 📂 **Public work:** [geoai-data-pipelines](https://github.com/bhedquist-geo/geoai-data-pipelines), three teaching notebooks on spatial data pipelines with DuckDB, each of which opens in Google Colab. Two run with no accounts or tokens: one uses synthetic demo data, and one uses real Overture Maps building footprints with data quality checks. The third is a MotherDuck cloud version. The repo is MIT licensed.
 - 💧 **Applied research:** South Texas Sand Sheet change and Ogallala Aquifer depletion and drought, using remote sensing and GeoAI.
-- 🌱 **Learning:** Python and SQL for spatial data, applied statistics, machine learning, and modular, tested code.
-- 🧭 **Next:** satellite embeddings, geospatial foundation models (Prithvi, Clay), and SAM/SamGeo.
+- 🌱 **Learning:** Python and SQL for spatial data, applied statistics, machine learning, deep learning with PyTorch, and modular, tested code.
+- 🧭 **Next:** satellite embeddings (AlphaEarth), then a Prithvi-EO-2.0 fine-tune for a South Texas flood or drought task.
 
 ## Tech Stack
 
