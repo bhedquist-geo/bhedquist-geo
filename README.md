@@ -1,6 +1,6 @@
 # Hi, I'm Brent 👋
 
-**Geography Professor & GIS Educator** | GeoAI · Python · Google Earth Engine | Climate & environmental applications
+**Geography Professor & GIS Educator** | GeoAI · Python · SQL · Google Earth Engine | Climate & environmental applications
 
 ## About Me
 
@@ -11,7 +11,7 @@ I'm a geography professor at Texas A&M University-Kingsville with 20+ years of e
 - 🔭 **Building:** a cloud-native climate data pipeline for El Niño risk analysis with Google Earth Engine, xee, Xarray, Zarr, and Cloud Storage. The Earth Engine to Zarr stage and the model-ready data matrix are tested. Next are drought-index (SPI) notebooks and satellite embeddings.
 - 📂 **Public work:** [geoai-data-pipelines](https://github.com/bhedquist-geo/geoai-data-pipelines), three teaching notebooks on spatial data pipelines with DuckDB, each of which opens in Google Colab. Two run with no accounts or tokens: one uses synthetic demo data, and one uses real Overture Maps building footprints with data quality checks. The third is a MotherDuck cloud version. The repo is MIT licensed.
 - 💧 **Applied research:** South Texas Sand Sheet change and Ogallala Aquifer depletion and drought, using remote sensing and GeoAI.
-- 🌱 **Learning:** Python and SQL for spatial data, applied statistics, machine learning, deep learning with PyTorch, and modular, tested code.
+- 🌱 **Learning:** Python and SQL for spatial data, applied statistics, machine learning, deep learning with PyTorch, and modular, tested code. Recently completed online full-stack training (SQL databases, Node.js, Express, and introductory React), which I plan to apply to spatial data APIs and web maps.
 - 🧭 **Next:** satellite embeddings (AlphaEarth), then a Prithvi-EO-2.0 fine-tune for a South Texas flood or drought task.
 
 ## Tech Stack
@@ -53,6 +53,8 @@ I'm a geography professor at Texas A&M University-Kingsville with 20+ years of e
 ![PyTorch / TorchGeo](https://img.shields.io/badge/-PyTorch%20%2F%20TorchGeo-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TerraTorch](https://img.shields.io/badge/-TerraTorch-5C3EE8?style=flat)
 ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
 
 ## GeoAI Resource Lists
 
